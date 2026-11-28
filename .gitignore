@@ -1,0 +1,49 @@
+# Solana / Anchor
+.anchor
+.devnet/
+.local/
+.surfpool/
+test-ledger/
+ledger/
+
+# Rust
+target/
+**/*.rs.bk
+
+# JavaScript / Node.js / Yarn
+node_modules/
+.yarn/
+
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.secret
+
+# Solana wallet and deployment secrets
+**/*keypair*.json
+**/id.json
+**/deployer.json
+**/payment-signer.json
+**/bootstrap-authority.json
+**/buyer-v2.json
+
+# Build artifacts
+dist/
+build/
+
+# Generated source bundle
+echoloom-contract-audit-source.tar.gz
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
